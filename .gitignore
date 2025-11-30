@@ -1,0 +1,68 @@
+# =============== Unity Core ===============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+[Ll]ogs/
+[Mm]emoryCaptures/
+Artifacts/
+DerivedData/
+sysinfo.log
+
+# =============== Visual Studio / Rider ===============
+.vs/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.user
+*.userprefs
+*.mdb
+*.opendb
+*.VC.db
+
+# Keep these if you want .sln / .csproj in Git
+!DungeonAndMonsters.sln
+!Assembly-CSharp.csproj
+
+# =============== VSCode ===============
+.vscode/
+
+# =============== Addressables ===============
+Assets/AddressableAssetsData/*/*.bin*
+Assets/AddressableAssetsData/*/catalog_*.json
+Assets/AddressableAssetsData/*/catalog_*.hash
+Assets/AddressableAssetsData/*/AddressablesLink.xml
+
+# =============== TextMeshPro ===============
+[Tt]extMesh Pro/Resources/Font Assets/*
+!Assets/TextMesh Pro/Resources/Font Assets/*.asset
+
+# =============== OS Files ===============
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =============== Crash / Logs ===============
+*.log
+*.stacktrace
+*.crash
+*.dmp
+
+# =============== Builds ===============
+*.apk
+*.aab
+*.ipa
+*.app
+*.xcodeproj/
+*.xcworkspace/
+
+# =============== Unity Visual Scripting ===============
+Unity.VisualScripting.Generated/
+
+# =============== Editor Cache (Unity 6000) ===============
+ShaderCache/
+GICache/
+UpdateCache/
